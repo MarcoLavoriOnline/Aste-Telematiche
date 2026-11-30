@@ -1653,5 +1653,20 @@
     "lat": 44.3611725,
     "lon": 9.157872,
     "approssimato": false
+  },
+  "4363108": {
+    "lat": 44.4530949,
+    "lon": 9.0867813,
+    "approssimato": true
+  },
+  "4363107": {
+    "lat": 44.4530949,
+    "lon": 9.0867813,
+    "approssimato": true
+  },
+  "4363096": {
+    "lat": 44.5641434,
+    "lon": 8.9895956,
+    "approssimato": true
   }
 }
