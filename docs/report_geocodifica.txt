@@ -1,4 +1,4 @@
-Report geocodifica - generato il 2026-12-05T15:17:04.587059
+Report geocodifica - generato il 2026-12-06T15:19:33.222953
 Totale annunci: 151
 Geocodificati con successo: 151
 Senza coordinate: 0
