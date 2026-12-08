@@ -1,6 +1,6 @@
-Report geocodifica - generato il 2026-12-07T18:37:24.966484
-Totale annunci: 150
-Geocodificati con successo: 150
+Report geocodifica - generato il 2026-12-08T17:46:41.667027
+Totale annunci: 149
+Geocodificati con successo: 149
 Senza coordinate: 0
 (di cui falliti in QUESTO run, i restanti erano gia' falliti in run precedenti: 0)
 
