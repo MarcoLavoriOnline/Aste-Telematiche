@@ -1,6 +1,6 @@
 {
-  "data_estrazione": "2026-12-16T01:58:09.870270",
-  "totale": 136,
+  "data_estrazione": "2026-12-16T16:46:20.260867",
+  "totale": 138,
   "annunci": [
     {
       "codice_asta": "4316480",
@@ -723,21 +723,6 @@
       "stato": "gara da iniziare"
     },
     {
-      "codice_asta": "4340793",
-      "titolo": "ABITAZIONE DI TIPO ECONOMICO, CANTINA",
-      "indirizzo": "Via Craì, 12, 16036 Uscio GE, Italia",
-      "comune": "Uscio (GE)",
-      "categoria": "IMMOBILI-IMMOBILE RESIDENZIALE",
-      "ruolo": "86",
-      "anno": "2025",
-      "tipo_vendita": "Senza incanto",
-      "lotto": "LOTTO UNICO",
-      "prezzo_base": "€ 36000,00",
-      "descrizione": "BENE 1: Piena proprietà dell’immobile sito in Uscio, Via Craì 12/1 di due piani: il terreno è composto da soggiorno, cucina, vano scala, sottoscale, disimpegno, bagno, terrazzo, ri...",
-      "link": "https://www.astegiudiziarie.it//vendita-asta-appartamento-uscio-via-crai-12-16036-uscio-ge-italia-l2340429-p1318541",
-      "stato": "in corso o conclusa"
-    },
-    {
       "codice_asta": "4359522",
       "titolo": "ABITAZIONE DI TIPO ECONOMICO",
       "indirizzo": "Via Carlo Linneo, 304, 16159 Genova GE, Italia",
@@ -1095,7 +1080,7 @@
       "prezzo_base": "€ 64588,60",
       "descrizione": "Trattasi di un negozio ubicato al piano terreno di un edificio costruito nel 1952, composto da ingresso, numero due servizi igienici, sala massaggi, disimpegno, ripostiglio , camer...",
       "link": "https://www.astegiudiziarie.it//vendita-asta-negozio-genova-via-donghi-14-14-a-rossi-l2342901-p1320238",
-      "stato": "gara da iniziare"
+      "stato": "in corso o conclusa"
     },
     {
       "codice_asta": "4362264",
@@ -1305,7 +1290,7 @@
       "prezzo_base": "€ 75000,00",
       "descrizione": "Abitazione indipendente su due livelli fuori , fuori terra sita in Sant'Olcese (GE) Piazza Marconi 28, edificio unico, piano T-1",
       "link": "https://www.astegiudiziarie.it//vendita-asta-appartamento-sant-olcese-piazza-marconi-28-l2344398-p1321193",
-      "stato": "gara da iniziare"
+      "stato": "in corso o conclusa"
     },
     {
       "codice_asta": "4360487",
@@ -1320,6 +1305,21 @@
       "prezzo_base": "€ 77300,00",
       "descrizione": "Piena proprietà di appartamento sito in Genova (GE), Vico Squarciafico n. 5, interno 1, disposto su piani uno e ammezzato, composto al piano primo da un piccolo ingresso da cui si ...",
       "link": "https://www.astegiudiziarie.it//vendita-asta-appartamento-genova-vico-squarciafico-5-16123-genova-ge-italia-l2343868-p1320867",
+      "stato": "in corso o conclusa"
+    },
+    {
+      "codice_asta": "4357419",
+      "titolo": "POSTO AUTO, MAGAZZINO",
+      "indirizzo": "Via del Campasso, 58R",
+      "comune": "Genova (GE)",
+      "categoria": "IMMOBILI-ALTRA CATEGORIA",
+      "ruolo": "331",
+      "anno": "2025",
+      "tipo_vendita": "Senza incanto",
+      "lotto": "2",
+      "prezzo_base": "€ 77925,00",
+      "descrizione": "Magazzino al piano terra, composto da due locali con servizio igienico, dotati di tre ingressi e posto auto scoperto.",
+      "link": "https://www.astegiudiziarie.it//vendita-asta-posto-auto-genova-via-del-campasso-56r-58r-l2352858-p1326374",
       "stato": "gara da iniziare"
     },
     {
@@ -1653,6 +1653,21 @@
       "stato": "gara da iniziare"
     },
     {
+      "codice_asta": "4364003",
+      "titolo": "MAGAZZINO",
+      "indirizzo": "Via alla Chiesa di Geminiano, 20, 16162 Genova GE, Italia",
+      "comune": "Genova (GE)",
+      "categoria": "IMMOBILI-IMMOBILE COMMERCIALE",
+      "ruolo": "2",
+      "anno": "2025",
+      "tipo_vendita": "Senza incanto",
+      "lotto": "1",
+      "prezzo_base": "€ 130000,00",
+      "descrizione": "LOTTO 1 costituito da intera piena proprietà dei seguenti immobili in Genova Bolzaneto (GE), via Geminiano civ. 20: a) locale ad uso magazzino iscritto a catasto fabbricati alla Se...",
+      "link": "https://www.astegiudiziarie.it//vendita-asta-magazzino-genova-via-alla-geminiano-20-16162-genova-ge-italia-l2353958-p1327081",
+      "stato": "gara da iniziare"
+    },
+    {
       "codice_asta": "4346223",
       "titolo": "EDIFICI A DESTINAZIONE PARTICOLARE",
       "indirizzo": "via Pierino Negrotto Cambiaso 67 D",
@@ -1771,6 +1786,21 @@
       "descrizione": "PIENA PROPRIETA' DI  LOCALE AD USO NEGOZIO A SERRA RICCO' IN VIA PRIVATA DON MARIO BORDO 9-11 AL PIANO TERRA COMPOSTO DA GRANDE LOCALE CON ANNESSO BAGNO ED ANTIBAGNO E LOCALE AD US...",
       "link": "https://www.astegiudiziarie.it//vendita-asta-negozio-serra-ricco-via-don-mario-bordo-9-11-l2340063-p1318332",
       "stato": "in corso o conclusa"
+    },
+    {
+      "codice_asta": "4364062",
+      "titolo": "ABITAZIONE DI TIPO POPOLARE",
+      "indirizzo": "Via Capolungo 28r",
+      "comune": "Genova (GE)",
+      "categoria": "IMMOBILI-IMMOBILE RESIDENZIALE",
+      "ruolo": "57",
+      "anno": "2026",
+      "tipo_vendita": "Senza incanto",
+      "lotto": "LOTTO UNICO",
+      "prezzo_base": "€ 180000,00",
+      "descrizione": "Locale a piano terra, con due luci sulla strada, accatastato come magazzino ma utilizzato come ufficio e suscettibile di uso quale abitazione.",
+      "link": "https://www.astegiudiziarie.it//vendita-asta-appartamento-genova-via-capolungo-interno-28r-piano-t-l2354089-p1327154",
+      "stato": "gara da iniziare"
     },
     {
       "codice_asta": "4360720",
